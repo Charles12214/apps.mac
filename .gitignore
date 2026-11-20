@@ -1,0 +1,11 @@
+.DS_Store
+/.build
+.build/
+*.app
+*.dmg
+*.pkg
+temp.dmg
+build_dmg_staging/
+AppIcon.iconset/
+DerivedData/
+xcuserdata/
