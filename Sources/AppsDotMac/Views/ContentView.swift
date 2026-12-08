@@ -689,27 +689,27 @@ public struct ContentView: View {
                         )
                     )
                     .frame(width: 44, height: 44)
-                Image(systemName: "moon.stars.fill")
+                Image(systemName: "sparkles")
                     .font(.system(size: 18))
-                    .foregroundStyle(Color(hex: "1A73E8"))
+                    .foregroundStyle(Color(hex: "AF52DE"))
             }
 
             VStack(alignment: .leading, spacing: 3) {
                 HStack(spacing: 8) {
-                    Text("Coming Next in Workspace.mac V1.3.2")
+                    Text("Coming Next in Playback.mac V2.0")
                         .font(BrandFonts.heading(15, weight: .bold))
                     Text("ROADMAP")
                         .font(BrandFonts.mono(9.5, weight: .bold))
                         .tracking(0.6)
-                        .foregroundStyle(Color(hex: "1A73E8"))
+                        .foregroundStyle(Color(hex: "AF52DE"))
                         .padding(.horizontal, 7)
                         .padding(.vertical, 2)
                         .overlay(
                             RoundedRectangle(cornerRadius: 4, style: .continuous)
-                                .stroke(Color(hex: "1A73E8").opacity(0.4), lineWidth: 1)
+                                .stroke(Color(hex: "AF52DE").opacity(0.4), lineWidth: 1)
                         )
                 }
-                Text("Day & night ambient weather atmosphere (cool lunar rays after 7 PM), Google Sheets offline support, and first-load reliability.")
+                Text("Dynamic Island notch player, Dock & Float card players, interactive setup tour, and a fullscreen music experience — coming 2027.")
                     .font(BrandFonts.body(13, weight: .regular))
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -890,7 +890,7 @@ public struct ContentView: View {
                 settingsCard(title: "About apps.mac Launcher") {
                     VStack(alignment: .leading, spacing: 12) {
                         HStack {
-                            Text("Version 1.0.0 • MIT Open Source")
+                            Text("Version 1.0.1 • MIT Open Source")
                                 .font(BrandFonts.mono(12, weight: .medium))
                                 .foregroundStyle(.secondary)
                             Spacer()

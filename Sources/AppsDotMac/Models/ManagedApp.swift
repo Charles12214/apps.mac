@@ -39,12 +39,12 @@ public struct ManagedApp: Identifiable, Sendable {
             name: "Workspace.mac",
             subtitle: "Native Google Workspace Client",
             category: "Productivity",
-            tagline: "All 18 Google Workspace apps, Offline Docs & Slides, and 4-pane split-screen in a fast native WebKit client.",
-            description: "Replace dozens of heavy browser tabs with a calm, distraction-free native macOS workspace. Includes Clean-Room OfflineSuite support for Google Docs & Slides, multi-account isolation, saved multi-app groups, and ambient local weather.",
+            tagline: "All 18 Google Workspace apps, Offline Docs, Sheets & Slides, and 4-pane split-screen in a fast native WebKit client.",
+            description: "Replace dozens of heavy browser tabs with a calm, distraction-free native macOS workspace. Includes Clean-Room OfflineSuite support for Google Docs, Sheets & Slides, multi-account isolation, saved multi-app groups, and ambient local weather.",
             highlights: [
                 "18 Google Workspace apps & Gemini in one lightweight shell",
                 "Up to 4-pane multitasking split screen with saved groups",
-                "Offline Docs & Slides support with local sync detection",
+                "Offline Docs, Sheets & Slides support with local sync detection",
                 "Isolated persistent sessions for up to 5 Google accounts"
             ],
             bundleIdentifier: "com.workspacemac.app",
@@ -54,7 +54,7 @@ public struct ManagedApp: Identifiable, Sendable {
             iconResourceName: "workspace-icon",
             accentHex: "1A73E8",
             websiteURL: URL(string: "https://appsdotmac.dev/workspace")!,
-            fallbackVersion: "1.3.1"
+            fallbackVersion: "1.3.2.1"
         ),
         ManagedApp(
             id: "playback",
@@ -76,7 +76,7 @@ public struct ManagedApp: Identifiable, Sendable {
             iconResourceName: "playback-icon",
             accentHex: "AF52DE",
             websiteURL: URL(string: "https://appsdotmac.dev/playback")!,
-            fallbackVersion: "1.0.0"
+            fallbackVersion: "1.1.0"
         )
     ]
 }
